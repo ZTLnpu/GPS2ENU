@@ -1,0 +1,8 @@
+prefix=/home/ztl/Documents/NineCollege/GPS2ENU/devel
+
+Name: gps_to_enu
+Description: Description of gps_to_enu
+Version: 1.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

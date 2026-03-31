@@ -1,0 +1,8 @@
+prefix=/home/ztl/Documents/NineCollege/GPS2ENU/build/devel
+
+Name: gps2enu
+Description: Description of gps2enu
+Version: 1.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
